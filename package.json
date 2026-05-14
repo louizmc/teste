@@ -1,0 +1,8 @@
+{
+  "name": "sgman-paradas",
+  "version": "1.0.0",
+  "description": "App de registro de paradas de manutenção - SGMAN",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
